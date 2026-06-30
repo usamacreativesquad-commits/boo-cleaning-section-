@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BO Cleaning | Our Services</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --teal:#0f7c70;
+    --teal-dark:#0c6e63;
+    --teal-deep:#0a5d54;
+    --teal-bright:#15958a;
+    --mint:#e7f4f1;
+    --mint-soft:#f1f9f7;
+    --ink:#1f2a33;
+    --slate:#5c6b76;
+    --line:#e8edf0;
+    --white:#ffffff;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{
+    font-family:'Inter',sans-serif;
+    color:var(--ink);
+    background:var(--white);
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3,h4,.logo-text{font-family:'Poppins',sans-serif}
+  a{text-decoration:none;color:inherit}
+  .wrap{max-width:1320px;margin:0 auto;padding:0 28px}
+
+  /* ===== TOP BAR ===== */
+  .topbar{background:var(--teal-dark);color:#dff0ed;font-size:13px}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;height:42px;gap:20px;flex-wrap:wrap}
+  .topbar .left{display:flex;align-items:center;gap:8px;opacity:.95}
+  .topbar .right{display:flex;align-items:center;gap:26px}
+  .topbar .right .item{display:flex;align-items:center;gap:7px}
+  .topbar svg{width:15px;height:15px;flex-shrink:0}
+  .socials{display:flex;gap:10px}
+  .socials a{width:26px;height:26px;border-radius:50%;background:rgba(255,255,255,.12);display:grid;place-items:center;transition:.2s}
+  .socials a:hover{background:rgba(255,255,255,.25)}
+  .socials svg{width:13px;height:13px}
+
+  /* ===== HEADER ===== */
+  header{background:var(--white);border-bottom:1px solid var(--line);position:sticky;top:0;z-index:40}
+  header .wrap{display:flex;align-items:center;justify-content:space-between;height:88px;gap:24px}
+  .brand{display:flex;align-items:center;gap:14px}
+  .brand-mark{width:54px;height:54px;border-radius:50%;border:2px solid var(--teal);display:grid;place-items:center;color:var(--teal);flex-shrink:0}
+  .brand-mark svg{width:30px;height:30px}
+  .logo-text b{font-family:'Poppins',sans-serif;font-weight:800;font-size:22px;letter-spacing:.5px;color:var(--ink);display:block;line-height:1.1}
+  .logo-text span{font-size:10.5px;letter-spacing:2px;color:var(--slate);font-weight:600}
+  nav ul{list-style:none;display:flex;align-items:center;gap:34px}
+  nav a{font-weight:500;font-size:15.5px;color:#37454f;display:flex;align-items:center;gap:5px;padding:6px 0;transition:.2s}
+  nav a:hover{color:var(--teal)}
+  nav a.active{color:var(--teal);border-bottom:2px solid var(--teal)}
+  .btn{display:inline-flex;align-items:center;gap:10px;background:var(--teal);color:#fff;font-weight:600;font-size:15px;padding:14px 24px;border-radius:10px;transition:.25s;border:none;cursor:pointer;font-family:'Inter',sans-serif}
+  .btn:hover{background:var(--teal-dark);transform:translateY(-1px)}
+  .btn svg{width:16px;height:16px}
+  .menu-toggle{display:none;background:none;border:none;color:var(--ink);cursor:pointer}
+
+  /* ===== HERO ===== */
+  .hero{background:linear-gradient(120deg,#e9f5f2 0%,#f4faf8 45%,#ffffff 100%);overflow:hidden}
+  .hero .wrap{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:40px;padding-top:64px;padding-bottom:64px}
+  .eyebrow{color:var(--teal);font-weight:700;font-size:14px;letter-spacing:3px;margin-bottom:18px}
+  .hero h1{font-size:54px;font-weight:800;line-height:1.08;color:var(--ink);margin-bottom:22px}
+  .hero h1 .accent{color:var(--teal)}
+  .hero p{color:var(--slate);font-size:17px;max-width:480px;margin-bottom:30px}
+  .hero-img{position:relative}
+  .hero-img img{width:100%;height:auto;border-radius:18px;display:block;box-shadow:0 30px 60px rgba(15,124,112,.18)}
+
+  /* ===== SERVICES ===== */
+  .services{padding:78px 0}
+  .sec-head{text-align:center;margin-bottom:52px}
+  .sec-head h2{font-size:38px;font-weight:700;color:var(--ink);display:inline-block}
+  .sec-head .rule{width:78px;height:4px;background:var(--teal);border-radius:3px;margin:14px auto 0}
+  .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:26px}
+  .card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:30px 28px;transition:.28s;display:flex;flex-direction:column}
+  .card:hover{transform:translateY(-6px);box-shadow:0 24px 44px rgba(20,40,50,.10);border-color:#d6e6e2}
+  .card-top{display:flex;align-items:center;gap:16px;margin-bottom:18px}
+  .card-icon{width:62px;height:62px;border-radius:14px;background:var(--mint);color:var(--teal);display:grid;place-items:center;flex-shrink:0}
+  .card-icon svg{width:30px;height:30px}
+  .card-top h3{font-size:19px;font-weight:700;color:var(--teal);line-height:1.25}
+  .card>p{color:var(--slate);font-size:15px;margin-bottom:20px}
+  .card ul{list-style:none;display:flex;flex-direction:column;gap:11px;margin-bottom:24px}
+  .card li{display:flex;align-items:center;gap:11px;font-size:14.5px;color:#3b4953}
+  .check{width:19px;height:19px;flex-shrink:0;color:var(--teal-bright)}
+  .more{margin-top:auto;color:var(--teal);font-weight:600;font-size:15px;display:inline-flex;align-items:center;gap:8px;transition:.2s}
+  .more svg{width:15px;height:15px;transition:.2s}
+  .more:hover svg{transform:translateX(5px)}
+
+  /* ===== TRUST BAR ===== */
+  .trust{background:#f4f7f8;border-top:1px solid var(--line);padding:34px 0}
+  .trust .wrap{display:flex;align-items:stretch;gap:18px;flex-wrap:wrap}
+  .trust-row{flex:1;min-width:0;display:flex;align-items:center;gap:34px;flex-wrap:wrap}
+  .feat{display:flex;align-items:center;gap:14px;min-width:185px}
+  .feat-ic{color:var(--teal);flex-shrink:0}
+  .feat-ic svg{width:36px;height:36px}
+  .feat b{display:block;font-family:'Poppins',sans-serif;font-weight:600;font-size:15.5px;color:var(--ink)}
+  .feat span{font-size:13px;color:var(--slate);line-height:1.4}
+  .cta-box{background:var(--teal-dark);color:#fff;border-radius:14px;padding:26px 28px;width:330px;flex-shrink:0;display:flex;flex-direction:column;gap:6px}
+  .cta-box .ic{width:46px;height:46px;border-radius:50%;background:rgba(255,255,255,.16);display:grid;place-items:center;margin-bottom:8px}
+  .cta-box .ic svg{width:22px;height:22px}
+  .cta-box h4{font-size:17px;font-weight:700;line-height:1.3}
+  .cta-box p{font-size:13.5px;color:#cfe7e2;margin-bottom:12px}
+  .cta-box .btn{background:#fff;color:var(--teal-dark);justify-content:center}
+  .cta-box .btn:hover{background:#eafaf6}
+
+  /* ===== RESPONSIVE ===== */
+  @media(max-width:1080px){
+    .grid{grid-template-columns:repeat(2,1fr)}
+    .hero h1{font-size:44px}
+  }
+  @media(max-width:900px){
+    nav,.header-cta{display:none}
+    .menu-toggle{display:block}
+    .hero .wrap{grid-template-columns:1fr;text-align:left}
+    .hero-img{order:-1}
+    .topbar .left{display:none}
+  }
+  @media(max-width:680px){
+    .grid{grid-template-columns:1fr}
+    .hero h1{font-size:36px}
+    .sec-head h2{font-size:30px}
+    .cta-box{width:100%}
+    .topbar .right{gap:14px;font-size:12px}
+  }
+</style>
+</head>
+<body>
+
+<!-- TOP BAR -->
+<div class="topbar">
+  <div class="wrap">
+    <div class="left">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>
+      <span>Serving Toronto, Ontario &amp; Surrounding Areas</span>
+    </div>
+    <div class="right">
+      <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg>(647) 123-4567</span>
+      <span class="item"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg>info@bocleaning.ca</span>
+      <div class="socials">
+        <a href="#" aria-label="Clock"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></a>
+        <a href="#" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
+        <a href="#" aria-label="WhatsApp"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15l-1.3 4.7 4.8-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-2.8.7.8-2.8-.2-.3A8 8 0 1 1 12 20zm4.4-5.6c-.2-.1-1.4-.7-1.6-.8s-.4-.1-.5.1-.6.8-.8 1-.3.2-.5.1a6.5 6.5 0 0 1-3.2-2.8c-.2-.4.2-.4.6-1.2.1-.1 0-.3 0-.4l-.7-1.7c-.2-.4-.4-.4-.5-.4h-.5a1 1 0 0 0-.7.3A2.8 2.8 0 0 0 6.5 11c0 1.7 1.2 3.3 1.4 3.5s2.4 3.6 5.7 5c2 .8 2 .5 2.4.5s1.4-.6 1.6-1.1.2-1 .1-1.1-.3-.2-.5-.3z"/></svg></a>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- HEADER -->
+<header>
+  <div class="wrap">
+    <div class="brand">
+      <div class="brand-mark">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 21h18M5 21V8l7-5 7 5v13M9 21v-5a3 3 0 0 1 6 0v5"/></svg>
+      </div>
+      <div class="logo-text">
+        <b>BO CLEANING</b>
+        <span>CLEAN SPACES. BETTER LIVING.</span>
+      </div>
+    </div>
+    <nav>
+      <ul>
+        <li><a href="#">Home</a></li>
+        <li><a href="#">About Us</a></li>
+        <li><a href="#" class="active">Services <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></a></li>
+        <li><a href="#">Pricing</a></li>
+        <li><a href="#">Blog</a></li>
+        <li><a href="#">Reviews</a></li>
+        <li><a href="#">Contact Us</a></li>
+      </ul>
+    </nav>
+    <a href="#" class="btn header-cta">Get a Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <button class="menu-toggle" aria-label="Menu"><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="wrap">
+    <div class="hero-copy">
+      <div class="eyebrow">OUR SERVICES</div>
+      <h1>Professional Cleaning Services for <span class="accent">Every Need</span></h1>
+      <p>We offer a wide range of cleaning services for homes, offices, and commercial spaces. Whatever your cleaning needs, we've got you covered.</p>
+      <a href="#" class="btn">Get a Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+    <div class="hero-img">
+      <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=900&q=80" alt="Professional cleaners at work">
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services">
+  <div class="wrap">
+    <div class="sec-head">
+      <h2>Our Cleaning Services</h2>
+      <div class="rule"></div>
+    </div>
+    <div class="grid">
+
+      <!-- Card 1 -->
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 11l9-8 9 8M5 10v10h14V10"/></svg></div>
+          <h3>Residential<br>Cleaning</h3>
+        </div>
+        <p>Keep your home clean, fresh, and comfortable.</p>
+        <ul>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Regular House Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Deep Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Spring Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Custom Cleaning Plans</li>
+        </ul>
+        <a href="#" class="more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <!-- Card 2 -->
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="4" y="3" width="16" height="18" rx="1"/><path d="M9 7h2M13 7h2M9 11h2M13 11h2M9 15h2M13 15h2"/></svg></div>
+          <h3>Office<br>Cleaning</h3>
+        </div>
+        <p>A clean office boosts productivity and leaves a great impression.</p>
+        <ul>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Daily / Weekly Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Workstation Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Common Area Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Washroom &amp; Kitchen Care</li>
+        </ul>
+        <a href="#" class="more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <!-- Card 3 -->
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 3l1.8 4.2L18 9l-4.2 1.8L12 15l-1.8-4.2L6 9l4.2-1.8L12 3zM18 14l.9 2.1L21 17l-2.1.9L18 20l-.9-2.1L15 17l2.1-.9L18 14z"/></svg></div>
+          <h3>Deep<br>Cleaning</h3>
+        </div>
+        <p>A detailed clean for a healthier and fresher environment.</p>
+        <ul>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Kitchen Deep Clean</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Bathroom Deep Clean</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Baseboards &amp; Corners</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Appliances Cleaning</li>
+        </ul>
+        <a href="#" class="more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <!-- Card 4 -->
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 8l-9-5-9 5 9 5 9-5zM3 8v8l9 5 9-5V8M12 13v8"/></svg></div>
+          <h3>Move In / Move Out<br>Cleaning</h3>
+        </div>
+        <p>Moving? We'll make your transition stress-free.</p>
+        <ul>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Move In Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Move Out Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Rental Property Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Real Estate Cleaning</li>
+        </ul>
+        <a href="#" class="more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <!-- Card 5 -->
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 20h16M5 20v-6a7 7 0 0 1 14 0v6M12 7V3M9 5h6"/></svg></div>
+          <h3>Post Construction<br>Cleaning</h3>
+        </div>
+        <p>We remove the dust, debris and leave it spotless.</p>
+        <ul>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Dust &amp; Debris Removal</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Floor &amp; Surface Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Window Cleaning</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Detail Cleaning</li>
+        </ul>
+        <a href="#" class="more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+      <!-- Card 6 -->
+      <div class="card">
+        <div class="card-top">
+          <div class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9l1-5h16l1 5M4 9v11h16V9M4 9h16M9 20v-6h6v6"/></svg></div>
+          <h3>Commercial<br>Cleaning</h3>
+        </div>
+        <p>Clean spaces for businesses of all sizes.</p>
+        <ul>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Retail Stores</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Medical Offices</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Restaurants</li>
+          <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M20 6 9 17l-5-5"/></svg>Industrial Spaces</li>
+        </ul>
+        <a href="#" class="more">Learn More <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TRUST BAR -->
+<section class="trust">
+  <div class="wrap">
+    <div class="trust-row">
+      <div class="feat">
+        <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 2l8 4v6c0 5-3.5 8.5-8 10-4.5-1.5-8-5-8-10V6l8-4z"/><path d="M9 12l2 2 4-4"/></svg></div>
+        <div><b>Fully Insured</b><span>Your property is in safe hands</span></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="9" cy="8" r="3"/><circle cx="17" cy="9" r="2.3"/><path d="M3 20v-1a5 5 0 0 1 10 0v1M14 20v-1a4 4 0 0 1 7-2.6"/></svg></div>
+        <div><b>Trained &amp; Trusted</b><span>Professional and background-checked staff</span></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M11 20A7 7 0 0 1 4 13c0-5 4-9 16-9 0 9-4 15-9 16z"/><path d="M5 19c2-5 5-7 9-8"/></svg></div>
+        <div><b>Eco-Friendly Products</b><span>Safe for your family, pets &amp; the environment</span></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><circle cx="12" cy="12" r="9"/><path d="M15 9a3 3 0 0 0-3-2c-1.7 0-3 1-3 2.3 0 3 6 1.5 6 4.4 0 1.4-1.3 2.3-3 2.3a3 3 0 0 1-3-2M12 5v2M12 17v2"/></svg></div>
+        <div><b>Transparent Pricing</b><span>No hidden fees, ever.</span></div>
+      </div>
+      <div class="feat">
+        <div class="feat-ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"><path d="M12 21s-7-4.5-9.5-9C1 9 2.5 5.5 6 5.5c2 0 3.2 1.2 4 2.5.8-1.3 2-2.5 4-2.5 3.5 0 5 3.5 3.5 6.5C19 16.5 12 21 12 21z"/></svg></div>
+        <div><b>100% Satisfaction</b><span>We're not happy until you are.</span></div>
+      </div>
+    </div>
+
+    <div class="cta-box">
+      <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.9.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z"/></svg></div>
+      <h4>Need a Cleaning Service? We're Here to Help!</h4>
+      <p>Call us or book online in less than 60 seconds.</p>
+      <a href="#" class="btn">Get a Free Quote <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+  </div>
+</section>
+
+</body>
+</html>
